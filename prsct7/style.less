@@ -1,0 +1,308 @@
+
+@dark: #172033;
+@accent: #6c63ff;
+@light: #f4f6fb;
+@text: #30394d;
+@radius: 18px;
+
+.container() {
+    width: min(1100px, 90%);
+    margin: 0 auto;
+}
+
+.hover-lift() {
+    transition: transform .25s ease, box-shadow .25s ease;
+
+    &:hover {
+        transform: translateY(-6px);
+        box-shadow: 0 14px 30px rgba(23, 32, 51, .13);
+    }
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    color: @text;
+    line-height: 1.6;
+}
+
+.container {
+    .container();
+}
+
+.header {
+    background: @dark;
+    color: white;
+
+    &__inner {
+        min-height: 72px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 24px;
+    }
+}
+
+.logo {
+    color: white;
+    font-size: 25px;
+    font-weight: 800;
+    text-decoration: none;
+
+    span {
+        color: #9d97ff;
+    }
+}
+
+.nav {
+    display: flex;
+    gap: 28px;
+
+    a {
+        color: white;
+        text-decoration: none;
+
+        &:hover {
+            color: #aaa5ff;
+        }
+    }
+}
+
+.hero {
+    background: linear-gradient(120deg, #eef0ff, #f9faff);
+    padding: 70px 0;
+
+    &__inner {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 50px;
+    }
+
+    &__content {
+        max-width: 520px;
+    }
+
+    h1 {
+        color: @dark;
+        font-size: clamp(36px, 5vw, 58px);
+        line-height: 1.1;
+        margin: 10px 0 18px;
+    }
+
+    &__text {
+        font-size: 18px;
+        margin-bottom: 28px;
+    }
+}
+
+.eyebrow {
+    color: @accent;
+    font-size: 13px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.button {
+    display: inline-block;
+    background: @accent;
+    color: white;
+    padding: 13px 25px;
+    border-radius: 999px;
+    text-decoration: none;
+    font-weight: 700;
+    transition: background .2s ease, transform .2s ease;
+
+    &:hover {
+        background: darken(@accent, 10%);
+        transform: translateY(-3px);
+    }
+
+    &--light {
+        background: white;
+        color: @accent;
+    }
+
+    &--light:hover {
+        background: @light;
+    }
+}
+
+.product-art {
+    width: 340px;
+    height: 280px;
+    flex: 0 0 340px;
+    position: relative;
+    border-radius: 45% 55% 55% 45%;
+    background: radial-gradient(circle at 50% 45%, #aaa5ff, #6c63ff 65%, #5149c9);
+    box-shadow: 0 25px 55px rgba(108, 99, 255, .25);
+}
+
+.headphone {
+    position: absolute;
+    top: 55px;
+    width: 85px;
+    height: 145px;
+    background: linear-gradient(90deg, #20283a, #59627a);
+    border: 9px solid #dfe2f3;
+    border-radius: 45px 45px 35px 35px;
+    box-shadow: 8px 12px 18px rgba(0,0,0,.2);
+
+    &--left {
+        left: 82px;
+        transform: rotate(-18deg);
+    }
+
+    &--right {
+        right: 82px;
+        transform: rotate(18deg);
+    }
+}
+
+.art-label {
+    position: absolute;
+    bottom: 18px;
+    right: 24px;
+    color: white;
+    font-weight: 900;
+    font-size: 17px;
+    line-height: 1.05;
+    letter-spacing: 2px;
+    text-align: right;
+}
+
+.section {
+    padding: 65px 0;
+}
+
+h2 {
+    color: @dark;
+    font-size: 32px;
+    margin: 0 0 30px;
+}
+
+.feature-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.feature {
+    background: white;
+    border: 1px solid #e8eaf2;
+    border-radius: @radius;
+    padding: 26px;
+
+    .hover-lift();
+
+    h3 {
+        color: @dark;
+        margin: 12px 0 6px;
+    }
+
+    p {
+        margin: 0;
+    }
+
+    &__icon {
+        width: 48px;
+        height: 48px;
+        display: grid;
+        place-items: center;
+        background: #eeedff;
+        color: @accent;
+        border-radius: 14px;
+        font-size: 25px;
+    }
+}
+
+.promo {
+    background: @accent;
+    color: white;
+
+    &__inner {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 25px;
+    }
+
+    h2 {
+        color: white;
+        margin-bottom: 8px;
+    }
+
+    p {
+        margin: 5px 0;
+    }
+}
+
+.footer {
+    background: @dark;
+    color: #cbd0df;
+    text-align: center;
+    padding: 22px 0;
+    font-size: 14px;
+}
+
+@media (max-width: 700px) {
+
+    .header__inner,
+    .hero__inner,
+    .promo__inner {
+        flex-direction: column;
+        text-align: center;
+        padding-top: 15px;
+        padding-bottom: 15px;
+    }
+
+    .nav {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 12px 20px;
+    }
+
+    .hero {
+        padding: 45px 0;
+    }
+
+    .product-art {
+        width: 280px;
+        height: 230px;
+        flex-basis: 230px;
+    }
+
+    .headphone {
+        top: 43px;
+        height: 120px;
+        width: 70px;
+    }
+
+    .headphone--left {
+        left: 65px;
+    }
+
+    .headphone--right {
+        right: 65px;
+    }
+
+    .feature-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .section {
+        padding: 45px 0;
+    }
+
+    h2 {
+        font-size: 27px;
+    }
+}

@@ -138,7 +138,7 @@ button:hover {
     margin-bottom: 10px;
 }
 
-/* ЗАВДАННЯ 1 — JUSTIFY-CONTENT */
+/* з1 */
 
 .buttons {
     display: flex;
@@ -149,7 +149,7 @@ button:hover {
 
 
 
-/* ЗАВДАННЯ 2 — FLEX-DIRECTION */
+/* з2 */
 
 .direction-container {
     display: flex;
@@ -168,7 +168,7 @@ button:hover {
 
 
 
-/* ЗАВДАННЯ 3 — FLEX-WRAP */
+/* 3з */
 
 .flex-container {
     display: flex;
@@ -185,7 +185,7 @@ button:hover {
     text-align: center;
 }
 
-/* ЗАВДАННЯ 4 І 5 — GRID */
+/* 4і5 грід */
 
 .grid-example {
     display: grid;
@@ -207,7 +207,7 @@ button:hover {
     background-color: #90e0ef !important;
 }
 
-/* ЗАВДАННЯ 6 — АДАПТИВНА GRID-СІТКА */
+/* сітка грід */
 
 .adaptive-grid {
     display: grid;
